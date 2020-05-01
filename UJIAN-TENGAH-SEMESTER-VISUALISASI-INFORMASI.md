@@ -66,6 +66,9 @@ c) Menentukan layout. Tahap layouting merupakan tahap menentukan posisi dari set
 
 - Memahami Struktur Data JSON
 
+![4](https://user-images.githubusercontent.com/63991520/80789971-c9415700-8bb7-11ea-8998-5fdf43ed64e5.PNG)
+
+
 
 
 Kita asumsikan bahwa file json tersebut didefinisika sebagai varibell data. Maka untuk mengakses data row pada data json tersebut adalah data[2]['data']. Bilangan 2 merupakan index dari data dimana lokasi data row berada.
