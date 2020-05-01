@@ -108,7 +108,10 @@ Layout visualisasi kita susun berdasarkan problem statemen yang sudah dibuat. St
 
 Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen terkait. Kita perlu menyusun layout dalam Codeigniter yang kita buat.
 
+![7](https://user-images.githubusercontent.com/63991520/80790556-6486fc00-8bb9-11ea-952a-07cb9979f93a.PNG)
 
+
+- Mengupdate visin.php/views untuk membuat layout yang diinginkan
 
 
 
