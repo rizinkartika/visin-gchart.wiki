@@ -137,11 +137,16 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 3)	Data penjualan berdasarkan Produk
 4)	Data penjualan berdasarkan bulan di tahun tertentu.
 
-- Langkah pertama, menggunakan Google charts memastikan bahwa kode pada file Visin.php/conrollers seperti pada gambar dibawah:
+- Langkah pertama, menggunakan Google charts memastikan bahwa kode pada file Visin.php/controllers seperti pada gambar dibawah:
 
-![11](https://user-images.githubusercontent.com/63991520/80791331-87b2ab00-8bbb-11ea-8cde-a8177e6c6fff.PNG)
-
-![12](https://user-images.githubusercontent.com/63991520/80791345-90a37c80-8bbb-11ea-91f7-b522dc9a4678.PNG)
+![g1](https://user-images.githubusercontent.com/63991520/80804594-d4a87880-8bdf-11ea-987d-c42c6385ad72.PNG)
+![g2](https://user-images.githubusercontent.com/63991520/80804602-d83bff80-8bdf-11ea-843d-b07f31a2de15.PNG)
+![g3](https://user-images.githubusercontent.com/63991520/80804604-db36f000-8bdf-11ea-82a3-7ba8ddaf34d3.PNG)
+![g4](https://user-images.githubusercontent.com/63991520/80804612-de31e080-8bdf-11ea-9160-dc5cdfe848fa.PNG)
+![g5](https://user-images.githubusercontent.com/63991520/80804623-e9850c00-8bdf-11ea-9879-405485942a95.PNG)
+![g6](https://user-images.githubusercontent.com/63991520/80804629-edb12980-8bdf-11ea-81ca-39846e901949.PNG)
+![g7](https://user-images.githubusercontent.com/63991520/80804637-f275dd80-8bdf-11ea-9d4a-520d366f8d02.PNG)
+![g8](https://user-images.githubusercontent.com/63991520/80804650-f6a1fb00-8bdf-11ea-862c-5675c6a9ac7f.PNG)
 
 - Kode file visin.php/views
 
