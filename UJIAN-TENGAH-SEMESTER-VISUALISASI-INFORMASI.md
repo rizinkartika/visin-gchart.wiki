@@ -113,6 +113,11 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 - Mengupdate visin.php/views untuk membuat layout yang diinginkan
 
+![8](https://user-images.githubusercontent.com/63991520/80790712-cc3d4700-8bb9-11ea-917f-f80cba136458.PNG)
+
+
+
+
 
 
 
