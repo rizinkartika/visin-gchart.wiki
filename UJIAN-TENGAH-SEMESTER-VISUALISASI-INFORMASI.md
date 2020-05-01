@@ -1,0 +1,115 @@
+
+**1.	Pengantar**
+
+Visualisasi data merupakan representasi visual dan teknik interaksi dengan memanfaatkan indera penglihatan manusia yang diolah dalam pikiran sehingga memungkinkan pengguna dapat melihat, menjelajahi, dan memahami sejumlah besar informasi sekaligus.Visualisasi informasi membantu pengguna untuk memperoleh pengetahuan melalui berbagai macam variabel data yang disajikan dalam bentuk grafis.
+
+Kita akan membuat :
+
+Manfaat dari visualisasi data diantaranya adalah:
+-	Memudahkan pengguna melihat, menjelajahi, dan memahami sejumlah informasi sekaligus.
+-	Membantu pengguna untuk memperoleh pengetahuan baru tentang sebuah proses.
+-	Membantu pengguna untuk menentukan keputusan.
+
+**2.	Menyiapkan Framework Pengembangan**
+
+Framework yang digunakan :
+-	Codeigniter v3.x.x (PHP Framework)
+-	Uikit v3.x.x (UI Framework)
+-	Google Charts (Visualization Framework
+
+Syarat Pengembangan :
+-	Web Service (Misal: Apache). Jika belum memiliki, Anda dapat memasangnya melalui pihak ketiga misalnya Xampp.
+-	PHP (otomatis tersedia jika menggunakan Xampp).
+-	Mysql (otomatis tersedia jika menggunakan Xampp)
+
+•	Instalasi Codeigniter
+
+Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) yang dapat digunakan oleh pengembang dalam membangun aplikasi berbasis server menggunakan bahasa PHP.
+
+•	Instalasi Uikit
+
+Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter.
+Tampilan pada browser jika uikit telah berhasil dipasang :
+
+•	Instalasi Google Charts
+
+Google Charts merupakan framework visualisasi data. Berisi grafik-grafik yang dapat digunakan secara mudah untuk memvisualkan data. Google Charts tidak menyediakan file-file yang harus disimpan dalam file lokal kita, tapi menyediakan tautan librari yang dapat diintegrasikan kedalam proyek Codeigniter
+
+**3.	Tahapan visualisasi** 
+
+Tahapan-tahapan Visualisasi :
+
+- Menentukan data row yang akan kita olah. Data row merupakan sekumpulan baris data yang memuat beberapa variabel informasi.
+- Menyusun problem statement:
+
+a) Membuat data tabel dalam format cross tabulation. Langkah berikutnya adalah menyusun cross tabulation berdasarkan baris data dan problem statement. Satu probem statement akan menghasilkan satu cross tabulation. Mungkin tahap ini akan memerlukan algoritma untuk membuat data row menjadi format cross tabulation yang kita inginkan.
+
+b) Menentukan teknik visualisasi. Teknik visualisasi merupakan bentuk visual yang digunakan untuk menampilkan data. Secara umum teknik visualisasi terdiri dari Pie Chart (diagram lingkaran), Bar Chart (diagram batang), line chart (diagram garis), atau gabungan antara bar chart dan line chart. Pada tahap ini, kita menganisa teknik yang tepat untuk setiap cross tabulation yang sudah dibuat pada tahap sebelumnya.
+
+c) Menentukan layout. Tahap layouting merupakan tahap menentukan posisi dari setiap visualisasi pada layar utama visualisasi agar pengguna dapat menerima sejumlah besar informasi sekaligus. Oleh sebab itu halaman visualisasi sebaiknya merupakan single page sehingga aspek penyampaian informasi secara sekaligus dapat terpenuhi
+
+**4.	Menentukan Data Row**
+
+- Menyiapkan Data dalam File JSON dan meletakkan pada visin-gcharts/assets
+- Membaca File JSON. Tampilan pada browser jika file Json telah terbaca:
+
+- Memahami Struktur Data JSON
+GMBR:
+
+Kita asumsikan bahwa file json tersebut didefinisika sebagai varibell data. Maka untuk mengakses data row pada data json tersebut adalah data[2]['data']. Bilangan 2 merupakan index dari data dimana lokasi data row berada.
+
+- Mengkonversi data JSON menjadi Array PHP
+
+Setelah memahami struktur data json yang akan diolah, tahap berikutnya adalah mengkonversi data json tersebut dalam format Array PHP. Update kode pada Visin.php menjadi seperti berikut ini:
+
+Kode diatas memiliki tiga tahapan untuk dapat memperoleh data row. Tahapan tersebut adalah:
+1.	Memaca file json dalam bentuk string dengan variabel $dataStringJson.
+2.	Mengkonversi data string json menjadi Array Json menggunakan json_decode().
+3.	Mengakses data row yang diperlukan. Dalam kasus ini data row berada pada index 2 dan variabel data.
+Variabel $data=$dataJson[2]->data; merupakan variabel yang akan kita olah lebih lanjut.
+
+**5.	Menyusun Problem Statement**
+
+Berdasarkan data row yang sudah kita peroleh, problem statement dapat kita susun. Problem statement yang mungkin diperoleh dari data row terebut diantaranya adalah:
+
+1.	Bagaimana data penjualan berdasarkan region.
+2.	Bagaimana data penjualan berdasdarkan sales.
+3.	Bagaimana data penjualan berdasarkan produk.
+4.	Bagaimana data penjualan berdasarkan bulan di tahun tertentu.
+
+Problem statement sangat dipengaruhi oleh target pengguna. Oleh sebab itu, sebaiknya kita menentukan target pengguna terlebih dahulu dan juga melakukan wawancara untuk memperoleh problem statement yang tepat.
+Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. Oleh sebab itu pada tahap berikutnya kita perlu untuk menentukan algoritma agar diperoleh akumasi jumlah units berdasarkan kategori yang kita tentukan.
+
+**6.	Menentukan layout visualisasi** 
+
+Layout visualisasi kita susun berdasarkan problem statemen yang sudah dibuat. Studi kasus ini menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi.
+
+
+
+Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen terkait. Kita perlu menyusun layout dalam Codeigniter yang kita buat.
+
+
+
+
+
+
+- Maka akan menghasilkan layout seperti pada gambar :
+
+- Selanjutnya layout tersebut akan diisi dengan gravik visualisasi data berdasarkan :
+
+1)	Data penjualan berdasarkan Region
+2)	Data penjualan oleh Sales
+3)	Data penjualan berdasarkan Produk
+4)	Data penjualan berdasarkan bulan di tahun tertentu.
+
+- Langkah pertama, menggunakan Google charts memastikan bahwa kode pada file Visin.php/conrollers seperti pada gambar dibawah:
+
+
+
+
+
+- Maka, akan menghasilkan tampilan seperti pada gambar :
+
+
+**7.	Membuat problem Statement tambahan**
+
