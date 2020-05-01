@@ -32,6 +32,7 @@ Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) y
 
 Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter.
 Tampilan pada browser jika uikit telah berhasil dipasang :
+https://github.com/rizinkartika/visin-gchart/issues/2#issuecomment-622276530
 
 •	Instalasi Google Charts
 
