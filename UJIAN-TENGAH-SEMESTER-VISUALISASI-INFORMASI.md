@@ -102,6 +102,8 @@ Data penjualan kita peroleh dari variabel Units untuk setiap item yang terjual. 
 
 Layout visualisasi kita susun berdasarkan problem statemen yang sudah dibuat. Studi kasus ini menggunakan 5 problem statement sehingga akan menghasilkan 5 grafik visualisasi.
 
+![6 (2)](https://user-images.githubusercontent.com/63991520/80790378-df9be280-8bb8-11ea-96a2-d6dfd8c31824.png)
+
 
 
 Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen terkait. Kita perlu menyusun layout dalam Codeigniter yang kita buat.
