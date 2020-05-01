@@ -184,3 +184,12 @@ Untuk menampilkan jenis-jenis chart yang diinginkan
 
 
 
+
+Disusun oleh 
+
+Nama : Rizin Kartika
+
+NIM  : 1700016095
+
+Visualisasi Informasi (A)
+
