@@ -151,7 +151,7 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 
 
-- Maka, akan menghasilkan tampilan seperti pada gambar :
+- Maka, akan menghasilkan tampilan :
 
 
 **7.	Membuat problem Statement tambahan**
