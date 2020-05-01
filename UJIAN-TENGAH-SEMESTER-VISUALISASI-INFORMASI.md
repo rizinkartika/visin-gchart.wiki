@@ -156,3 +156,7 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 **7.	Membuat problem Statement tambahan**
 
+- Mengedit pada file Visin.php/Controllers
+
+- Mengedi pada file visin.php/views
+
