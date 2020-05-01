@@ -126,6 +126,7 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 - Maka akan menghasilkan layout seperti pada gambar :
 
+![10](https://user-images.githubusercontent.com/63991520/80791002-8a60d080-8bba-11ea-9533-4a79d4614d42.PNG)
 
 
 
