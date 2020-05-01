@@ -150,11 +150,11 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 - Kode file visin.php/views
 
-![13](https://user-images.githubusercontent.com/63991520/80791354-98632100-8bbb-11ea-971e-2f905a0481f7.PNG)
-
-![14](https://user-images.githubusercontent.com/63991520/80791369-9f8a2f00-8bbb-11ea-8567-9753ed1e8e77.PNG)
-
-
+![f1](https://user-images.githubusercontent.com/63991520/80804958-e8a0aa00-8be0-11ea-87d7-98c3b3b75869.PNG)
+![f2](https://user-images.githubusercontent.com/63991520/80804965-ecccc780-8be0-11ea-9248-9410a541d805.PNG)
+![f3](https://user-images.githubusercontent.com/63991520/80804978-f48c6c00-8be0-11ea-8b9c-1ab97e85e684.PNG)
+![f4](https://user-images.githubusercontent.com/63991520/80805009-0968ff80-8be1-11ea-81a6-a6ddd8b3d800.PNG)
+![f5](https://user-images.githubusercontent.com/63991520/80805019-0ec64a00-8be1-11ea-9a69-61677fc5e2e2.PNG)
 
 
 
@@ -183,7 +183,7 @@ Untuk menampilkan jenis-jenis chart yang diinginkan
 
 ![18](https://user-images.githubusercontent.com/63991520/80792481-c433d600-8bbe-11ea-93a4-db5a7978e533.PNG)
 
-- Menghasilkan tambahan tampilan chart sbb:
+- Menghasilkan tambahan tampilan chart sebagai berikut:
 
 ![19](https://user-images.githubusercontent.com/63991520/80792498-cb5ae400-8bbe-11ea-8db1-f96ebd8d4f74.PNG)
 
