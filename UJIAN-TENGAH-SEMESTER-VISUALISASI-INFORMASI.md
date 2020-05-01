@@ -9,7 +9,33 @@ Manfaat dari visualisasi data diantaranya adalah:
 -	Membantu pengguna untuk memperoleh pengetahuan baru tentang sebuah proses.
 -	Membantu pengguna untuk menentukan keputusan.
 
-**3.Tahapan visualisasi**
+**2.	Menyiapkan Framework Pengembangan**
+
+**Framework yang digunakan** :
+1. Codeigniter v3.x.x (PHP Framework)
+2. Uikit v3.x.x (UI Framework)
+3. Google Charts (Visualization Framework
+
+**Syarat Pengembangan** :
+Web Service (Misal: Apache). Jika belum memiliki, Anda dapat memasangnya melalui pihak ketiga misalnya Xampp.
+PHP (otomatis tersedia jika menggunakan Xampp).
+Mysql (otomatis tersedia jika menggunakan Xampp)
+
+
+* **Instalasi Codeigniter**
+
+Codeigniter merupakan perangkat lunak dengan sumber daya terbuka (open source) yang dapat digunakan oleh pengembang dalam membangun aplikasi berbasis server menggunakan bahasa PHP. 
+
+* **Instalasi Uikit**
+
+Uikit merupakan framework User Interface (UI) yang akan kita gunakan untuk membuat elemen-elemen desain seperti card dan layout. Uikit menyediakan file CSS dan Javascript yang dapat kita integrasikan pada project Codeigniter. Tampilan pada browser jika uikit telah berhasil dipasang :
+
+* **Instalasi Google Charts**
+
+Google Charts merupakan framework visualisasi data. Berisi grafik-grafik yang dapat digunakan secara mudah untuk memvisualkan data. Google Charts tidak menyediakan file-file yang harus disimpan dalam file lokal kita, tapi menyediakan tautan librari yang dapat diintegrasikan kedalam proyek Codeigniter. 
+
+
+**3. Tahapan visualisasi**
 
 Tahapan-tahapan Visualisasi :
 
