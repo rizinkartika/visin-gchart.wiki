@@ -153,10 +153,34 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 - Maka, akan menghasilkan tampilan :
 
+![visin](https://user-images.githubusercontent.com/63991520/80792426-a8303480-8bbe-11ea-81fa-9a8a52aa3d39.png)
+
+
 
 **7.	Membuat problem Statement tambahan**
 
-- Mengedit pada file Visin.php/Controllers
+- Mengupdate pada file Visin.php/Controllers
 
-- Mengedi pada file visin.php/views
+Melakukan pemanggilan fungsi index
+
+![15](https://user-images.githubusercontent.com/63991520/80792447-b1b99c80-8bbe-11ea-8e25-97c4a71f790d.PNG)
+
+![16](https://user-images.githubusercontent.com/63991520/80792457-b716e700-8bbe-11ea-9d2e-8df38fab91e5.PNG)
+
+
+- Mengupdate pada file visin.php/views
+
+![17](https://user-images.githubusercontent.com/63991520/80792471-bed68b80-8bbe-11ea-8b65-d8ebcae9c56e.PNG)
+
+Untuk menampilkan jenis-jenis chart yang diinginkan 
+
+![18](https://user-images.githubusercontent.com/63991520/80792481-c433d600-8bbe-11ea-93a4-db5a7978e533.PNG)
+
+- Menghasilkan tambahan tampilan chart sbb:
+
+![19](https://user-images.githubusercontent.com/63991520/80792498-cb5ae400-8bbe-11ea-8db1-f96ebd8d4f74.PNG)
+
+![20](https://user-images.githubusercontent.com/63991520/80792518-d281f200-8bbe-11ea-9bec-2af36ff77379.PNG)
+
+
 
