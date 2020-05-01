@@ -118,10 +118,16 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 
 
+![9](https://user-images.githubusercontent.com/63991520/80790835-0c9cc500-8bba-11ea-8483-6eba5744180b.PNG)
+
+
 
 
 
 - Maka akan menghasilkan layout seperti pada gambar :
+
+
+
 
 - Selanjutnya layout tersebut akan diisi dengan gravik visualisasi data berdasarkan :
 
