@@ -77,6 +77,9 @@ Kita asumsikan bahwa file json tersebut didefinisika sebagai varibell data. Maka
 
 Setelah memahami struktur data json yang akan diolah, tahap berikutnya adalah mengkonversi data json tersebut dalam format Array PHP. Update kode pada Visin.php menjadi seperti berikut ini:
 
+![5](https://user-images.githubusercontent.com/63991520/80790098-22a98600-8bb8-11ea-8f50-b61f88d0fdb2.PNG)
+
+
 Kode diatas memiliki tiga tahapan untuk dapat memperoleh data row. Tahapan tersebut adalah:
 1.	Memaca file json dalam bentuk string dengan variabel $dataStringJson.
 2.	Mengkonversi data string json menjadi Array Json menggunakan json_decode().
