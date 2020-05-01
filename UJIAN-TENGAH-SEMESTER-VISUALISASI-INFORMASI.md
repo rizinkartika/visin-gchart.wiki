@@ -5,6 +5,7 @@ Visualisasi data merupakan representasi visual dan teknik interaksi dengan meman
 
 Kita akan membuat :
 
+
 Manfaat dari visualisasi data diantaranya adalah:
 -	Memudahkan pengguna melihat, menjelajahi, dan memahami sejumlah informasi sekaligus.
 -	Membantu pengguna untuk memperoleh pengetahuan baru tentang sebuah proses.
