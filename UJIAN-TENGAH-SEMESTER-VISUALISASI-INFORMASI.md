@@ -139,6 +139,14 @@ Nomor pada layout tersebut mendandakan nomer visualisasi untuk problem statemen 
 
 - Langkah pertama, menggunakan Google charts memastikan bahwa kode pada file Visin.php/conrollers seperti pada gambar dibawah:
 
+![11](https://user-images.githubusercontent.com/63991520/80791331-87b2ab00-8bbb-11ea-8cde-a8177e6c6fff.PNG)
+
+![12](https://user-images.githubusercontent.com/63991520/80791345-90a37c80-8bbb-11ea-91f7-b522dc9a4678.PNG)
+
+![13](https://user-images.githubusercontent.com/63991520/80791354-98632100-8bbb-11ea-971e-2f905a0481f7.PNG)
+
+![14](https://user-images.githubusercontent.com/63991520/80791369-9f8a2f00-8bbb-11ea-8567-9753ed1e8e77.PNG)
+
 
 
 
