@@ -60,8 +60,13 @@ c) Menentukan layout. Tahap layouting merupakan tahap menentukan posisi dari set
 - Menyiapkan Data dalam File JSON dan meletakkan pada visin-gcharts/assets
 - Membaca File JSON. Tampilan pada browser jika file Json telah terbaca:
 
+![3](https://user-images.githubusercontent.com/63991520/80789814-5637e080-8bb7-11ea-9bbb-74d8be027bcb.png)
+
+
+
 - Memahami Struktur Data JSON
-GMBR:
+
+
 
 Kita asumsikan bahwa file json tersebut didefinisika sebagai varibell data. Maka untuk mengakses data row pada data json tersebut adalah data[2]['data']. Bilangan 2 merupakan index dari data dimana lokasi data row berada.
 
